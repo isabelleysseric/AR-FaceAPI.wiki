@@ -1,4 +1,4 @@
-<h1 align="center">Application de détection de visage en réalité augmentée</h1>
+<h1 align="center">Augmented Reality Face Detection Application</h1>
 <p align="center">
   <img src="https://github.com/isabelleysseric/AR-FaceAPI/blob/master/ar-face-detection.png" alt="AR FaceAPI image"/>
 </p>  
