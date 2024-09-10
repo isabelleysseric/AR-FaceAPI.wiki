@@ -3,14 +3,6 @@
   <img src="https://github.com/isabelleysseric/AR-FaceAPI/blob/master/ar-face-detection.png" alt="AR FaceAPI image"/>
 </p>  
 
-<p align='center'>
-  <a href="https://github.com/isabelleysseric/AR-FaceAPI/tree/main">AR-FaceAPI</a> (GitHub)
-  &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/AR-FaceAPI/wiki/Home">AR-FaceAPI</a> (Wiki)<br/>
-  <a href="https://github.com/isabelleysseric">isabelleysseric</a> (GitHub)
-  &nbsp; • &nbsp;<a href="https://isabelleysseric.com/">isabelleysseric.com</a> (Portfolio)
-  &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelleysseric/">isabelleysseric</a> (LinkedIn) <br/>
-</p>
-<br/>
 
 <h2 align="center">    
 
@@ -21,12 +13,12 @@
 
   <!-- Project Repo -->
   <a href="https://github.com/isabelleysseric/AR-FaceAPI/">
-    <img src="https://img.shields.io/badge/AR-Face_API-green?style=for-the-badge&logo={AR-FaceAPI}&logoColor=white" >
+    <img src="https://img.shields.io/badge/Repo-AR_Face_API-green?style=for-the-badge&logo={AR-FaceAPI}&logoColor=white" >
   </a>
 
   <!-- Wiki Project -->
   <a href="https://github.com/isabelleysseric/AR-FaceAPI/wiki/">
-    <img src="https://img.shields.io/badge/Wiki-AR-Face_API-green?style=for-the-badge&logo={AR-FaceAPI}&logoColor=white" >
+    <img src="https://img.shields.io/badge/Wiki-AR_Face_API-green?style=for-the-badge&logo={AR-FaceAPI}&logoColor=white" >
   </a><br>
     
   <!-- AI Page -->
